@@ -1,0 +1,2 @@
+pandas
+sport-activities-features==0.5.4
